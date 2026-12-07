@@ -1,0 +1,152 @@
+:root {
+  color-scheme: dark;
+  --background: #090d1b;
+  --panel: rgba(20, 29, 53, 0.88);
+  --border: rgba(130, 164, 255, 0.25);
+  --accent: #9db8ff;
+  --text: #edf1ff;
+  --muted: #aeb8d2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 32px 18px;
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  background:
+    radial-gradient(ellipse at 20% 15%, rgba(74, 91, 180, 0.24), transparent 42%),
+    radial-gradient(ellipse at 85% 75%, rgba(26, 131, 160, 0.16), transparent 38%),
+    var(--background);
+}
+
+.container {
+  width: min(100%, 720px);
+  margin: 0 auto;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 8vw, 3rem);
+}
+
+.intro {
+  margin: 12px 0 28px;
+  color: var(--muted);
+}
+
+.investigation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.investigation-link,
+.question-card {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--panel);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.investigation-link {
+  display: block;
+  width: 60%;
+  padding: 20px;
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.investigation-link:hover,
+.investigation-link:focus-visible {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.investigation-link strong {
+  display: block;
+  font-size: 1.15rem;
+}
+
+.investigation-link span {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.detail {
+  margin-top: 24px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: var(--accent);
+}
+
+.detail h2 {
+  margin-bottom: 20px;
+}
+
+.question-card {
+  width: 60%;
+  margin: 14px 0;
+  padding: 18px;
+}
+
+.question-card h3 {
+  margin: 0 0 14px;
+}
+
+.hint-button {
+  width: 100%;
+  margin-top: 9px;
+  padding: 13px 15px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  background: rgba(41, 55, 91, 0.8);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.hint-button:hover,
+.hint-button:focus-visible {
+  border-color: var(--accent);
+}
+
+.hint-text {
+  margin: 8px 0 14px;
+  padding: 12px;
+  border-left: 3px solid var(--accent);
+  border-radius: 4px;
+  color: var(--muted);
+  background: rgba(8, 13, 29, 0.65);
+  line-height: 1.7;
+}
+
+.notice {
+  padding: 16px;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+[hidden] {
+  display: none !important;
+}
